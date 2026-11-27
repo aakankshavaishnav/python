@@ -39,3 +39,17 @@ def is_prime(n):
 # Function call
 print(is_prime(7))   # True
 print(is_prime(10))  # False
+
+
+message = "global"
+
+def outer():
+    message = "enclosing"
+
+    def inner():
+        message = "local"
+        print(message)
+
+    inner()
+
+outer()

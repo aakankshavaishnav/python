@@ -133,11 +133,21 @@
 # i=1
 # while i <=4:
 #     column=1
+# #     print("*",end="")
+# # print()    
+# i=1
+# while i<=4:
+#     column =1
 #     print("*",end="")
+#     row =row+1
 # print()    
-i=1
-while i<=4:
-    column =1
-    print("*",end="")
-    row =row+1
-print()    
+
+
+i=0
+while i>=-10:
+    name ="rashi"
+    i=i-1
+    print(i)    
+
+# print(name)    
+    

@@ -134,7 +134,50 @@ def reverse(text):
     return reverse(text[1:])+text[0]
 print(reverse("cat"))
 
+# ASSIGNMENTS 2
+# 1. Sum of Digits at Even Positions
+def even(n):
+    if n==0:
+        return 0
+    digit=n%10
+    n=n//10
+    if n==0:
+        return 0
+    return n%10+even(n//10)
 
-count =0
-def count():
-    if   
+print(even(36554))
+
+
+# 2. Reverse a Number Without Converting It to a String
+def reverse(n):
+    if n==0:
+        return 0
+
+
+# Q3. Check palindrome using recursion
+
+def palindrome(s, start, end):
+    if start >= end:
+        return True
+
+    if s[start] != s[end]:
+        return False
+
+    return palindrome(s, start + 1, end - 1)
+
+word = "level"
+
+print(palindrome(word, 0, len(word) - 1))
+
+# Q4. Count a character
+
+def count_char(s, ch):
+    if s == "":
+        return 0
+
+    if s[0] == ch:
+        return 1 + count_char(s[1:], ch)
+
+    return count_char(s[1:], ch)
+
+print(count_char("programming", "m"))

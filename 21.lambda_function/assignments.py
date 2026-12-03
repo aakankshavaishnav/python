@@ -36,6 +36,6 @@ last_character=lambda a:a[-1]
 print(last_character("coding"))
 
 # 10. Calculate the Final Price
-final_price=lambda a,discsount: a-(a*(discsount/100))
+final_price=lambda a,discount: a-(a*(discount/100))
 print(final_price(1000,10))
 

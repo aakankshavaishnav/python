@@ -36,13 +36,13 @@ def show(n):
 
 show(2)
 
-def total(n):
-    if n == 0:
-        return 0
+# def total(n):
+#     if n == 0:
+#         return 0
 
-    return n + total(n - 1)
+#     return n + total(n - 1)
 
-print(total(5))  # Output: 15 (5 + 4 + 3 + 2 + 1 + 0)
+# print(total(5))  # Output: 15 (5 + 4 + 3 + 2 + 1 + 0)
 
 # def count(n):
 #     if n == 0:
@@ -51,3 +51,6 @@ print(total(5))  # Output: 15 (5 + 4 + 3 + 2 + 1 + 0)
 #     count(n + 1)
 
 # print(count(5))
+
+
+

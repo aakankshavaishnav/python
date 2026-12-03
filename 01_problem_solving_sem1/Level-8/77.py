@@ -1,10 +1,16 @@
 # Q77. Count Elements Greater than Average
-array=[1,2,3,4,5]
-# arr = [1, 2, 3, 4, 5]
-largest=0
-for elements in array:
-    avg =sum(array)/len(array)
-    print(avg)
-    # if avg>largest:
-        # print(largest)
+arr = [1, 2, 3, 4, 5]
 
+total = 0
+count = 0
+
+for i in arr:
+    total += i
+
+avg = total / len(arr)
+
+for i in arr:
+    if i > avg:
+        count += 1
+
+print(count)

@@ -6,3 +6,5 @@ if value in array:
     print(f"{value} is in the array")
 else:
     print(f"{value} is not in the array")
+
+    

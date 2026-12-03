@@ -262,3 +262,21 @@
 # # 
 # text = "Hello Python"
 # print(text.find("o", 5))
+
+s="madam"
+rev=""
+count=0
+for ch in s:
+    if ch in "aeiou":
+        count +=1
+
+print(count)        
+
+si="racecar"
+rev=""
+for ch in s :
+    rev=ch+rev 
+if si==rev:
+        print("palindrome")
+else:
+        print("not")

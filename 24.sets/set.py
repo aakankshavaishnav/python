@@ -35,5 +35,19 @@ print(s)
 # remove
 
 s={"red","blue","lavendar","black"}
-s.remove()
+s.remove("red")
 print(s)
+
+# union
+A={1,2,3,4}
+B={3,4,5}
+print(A | B)
+print(A.union(B))
+
+
+# interection
+A={1,2,3,4}
+B={3,4,5}
+print(A & B)
+print(A.intersection(B))
+
